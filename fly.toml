@@ -1,0 +1,19 @@
+# fly.toml app configuration file generated for teach-me-avax-bot on 2026-03-12T20:48:10+01:00
+#
+# See https://fly.io/docs/reference/configuration/ for information about how to use this file.
+#
+
+app = 'teach-me-avax-bot'
+primary_region = 'iad'
+
+[build]
+  dockerfile = 'Dockerfile'
+
+[processes]
+  bot = 'python bot.py'
+
+[[vm]]
+  memory = '256mb'
+  cpu_kind = 'shared'
+  cpus = 1
+  memory_mb = 256
